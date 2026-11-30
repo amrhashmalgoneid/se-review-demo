@@ -1,6 +1,6 @@
 import sqlite3
 
-DB_PASSWORD = "admin12345_secret_password"
+DB_PASSWORD = "admin12345_sjecret_password"
 
 def get_user(username):
     conn = sqlite3.connect("users.db")
